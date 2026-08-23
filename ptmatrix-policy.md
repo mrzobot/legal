@@ -9,9 +9,9 @@ PTMatrix is a pool league scoring and team management app. This policy explains 
 PTMatrix may store and process the following information when the app is used:
 
 - Team access codes used to sign in to a team workspace
-- Team names, player names, rosters, Fargo ratings, schedules, score sheets, match results, player points, and related league statistics
+- Team names, player names, rosters, ratings, schedules, score sheets, match results, player points, and related league statistics
 - App activity needed to save scores, sync score sheets across devices, and keep team data up to date
-- Basic technical data handled by Firebase services, such as device/app identifiers, authentication/session data, security tokens, crash or diagnostic signals if enabled, and server logs
+- Basic technical data handled by app infrastructure providers, such as device/app identifiers, authentication or session data, security tokens, diagnostic signals if enabled, and server logs
 
 PTMatrix does not ask users to create a public profile, does not sell personal information, and does not include third-party advertising.
 
@@ -22,12 +22,12 @@ Information is used to:
 - Let authorized users access the correct team workspace
 - Save and sync pool match scoring data
 - Show rosters, schedules, statistics, and archived sessions
-- Protect the app and database from unauthorized access or abuse
+- Protect the app and data from unauthorized access or abuse
 - Maintain, troubleshoot, and improve the app
 
 ## Service Providers
 
-PTMatrix uses Google Firebase services, including Firebase Authentication, Cloud Firestore, Firebase App Check, and Firebase Hosting. Firebase may process data according to Google's privacy and security practices.
+PTMatrix uses trusted infrastructure and security service providers to host the app, store app data, authenticate access, synchronize scorekeeping information, and protect against abuse. These providers may process data only as needed to support PTMatrix and are expected to protect data according to their own privacy and security commitments.
 
 ## Sharing
 
@@ -47,7 +47,7 @@ PTMatrix is intended for pool league scorekeeping and team administration. It is
 
 ## Security
 
-PTMatrix uses access codes, Firebase security rules, and Firebase App Check to help protect app data. No system can be guaranteed completely secure, but reasonable safeguards are used to reduce unauthorized access.
+PTMatrix uses access controls and security safeguards to help protect app data. No system can be guaranteed completely secure, but reasonable safeguards are used to reduce unauthorized access.
 
 ## Changes
 
