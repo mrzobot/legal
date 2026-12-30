@@ -1,6 +1,6 @@
 # BuxJar Privacy Policy
 
-Last updated December 19, 2026
+Last updated December 30, 2026
 
 BuxJar helps you track team penalties and balances. You can use it without a BuxJar account. We do not collect your team records on our servers, sell your information, or use advertising or analytics tools in the app.
 
@@ -18,9 +18,9 @@ BuxJar does not send the recap to anyone automatically. Your clipboard may be ac
 
 ## Purchases and restores
 
-BuxJar is free to download and offers an optional one-time Pro upgrade. The app store processes the purchase under its own privacy policy. BuxJar uses the store’s purchase status and transaction information to check, unlock, and restore Pro access. We do not receive your card details or send your team records to the store to verify a purchase.
+BuxJar is free to download and offers an optional one-time Pro upgrade. Apple processes the purchase through the App Store under its own privacy policy. BuxJar uses the store’s purchase status and transaction information to check, unlock, and restore Pro access. We do not receive your card details or send your team records to the store to verify a purchase.
 
-See [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/) or [Google’s Privacy Policy](https://policies.google.com/privacy), depending on your store.
+See [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ## Keeping and deleting records
 
