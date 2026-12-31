@@ -21,7 +21,7 @@ Please enter only information you need for your trip. You can use nicknames rath
 
 ## Notifications
 
-If you grant iOS notification permission, the app can schedule local reminders for items and flight check-in. You can manage or turn off reminders in the app and revoke notification permission in your device settings. Depending on your settings, notification content may be visible on your lock screen. Use your device's notification preview settings to control what is shown.
+If you grant iOS notification permission, the app can schedule local reminders for items and flight check-in. Notification titles may identify the reminder category, and a notification can open the relevant saved record when you tap it. Depending on your choices and device settings, notification content may be visible on your lock screen. You can manage or turn off reminders and their available preview options in the app, and revoke notification permission or change preview behavior in iOS settings.
 
 ## Sharing a trip
 
@@ -31,7 +31,13 @@ Trip Assistant does not send your itinerary automatically. If you choose to shar
 
 ## Backups and external services
 
-The normal trip experience is local-first. The trip data store is designed to be excluded from routine device backup. If a version offers optional encrypted personal-cloud recovery, such as iCloud, it will require a separate choice to enable it. Backups you choose to make are subject to the cloud provider's own privacy policy and your account settings. Disabling a backup feature does not necessarily delete an existing backup.
+The normal trip experience is local-first. The app asks iOS to exclude its encrypted trip vault from routine device backups. Local app preferences, including your nickname, are stored separately and may be included in device backups depending on your settings.
+
+The development iOS app includes optional iCloud recovery. If you enable it, an encrypted recovery copy is stored in private storage associated with your own iCloud account. The app asks you to save a separate recovery key and enter it to enable or restore a backup. The key is not uploaded with the recovery copy. Backup is off by default and must be enabled for each new app session. Recovery requires both the copy and its key.
+
+This is a limited recovery copy, not a complete copy of everything in the app. It includes core trip details, saved flight numbers and departure information, and some packing preferences and quantities. It does not include private traveler rosters, notes, custom packing groups or items, scheduled reminders, flight connections, saved arrival dates and times, or separately remembered preferences. Replacing existing trips with a recovery copy can remove local information that was not in that copy. The exact recovery behavior will be reviewed before public release.
+
+Turning off backup stops new backups; it does not automatically remove the stored copy. Use the separate **Delete iCloud backup** action to remove it. Your iCloud account and backups are subject to Apple's privacy policy and account settings. The live iCloud recovery feature is still being evaluated.
 
 Experimental AI and flight-data integrations are not part of the ordinary offline experience. Before any such features are made available to users, this policy will identify the services involved, explain the information they receive and why, and describe consent and available controls.
 
@@ -39,7 +45,7 @@ See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ## Retention and deletion
 
-Your saved trips and their details stay in the app until you choose to delete them or clear the app's local data. You can delete trips and individual packing items, manage reminders, and remove saved preferences where available. Deleting information from the app does not delete copies you previously shared, optional backup copies, or records held separately by another service.
+Your saved trips and their details stay in the app until you choose to delete them or clear the app's local data. Archiving a trip retains its saved records but removes its scheduled reminders. Deleting a trip removes its saved local record and schedule. You can also remove individual packing items, reminders, saved preferences, and your nickname using their separate controls. Deleting one trip does not automatically clear cross-trip preferences or your nickname. Deleting information in Trip Assistant does not delete previously shared copies, optional backup copies, or records held by another service.
 
 Because the core trip records are local, we cannot retrieve or erase those records remotely for you. If you contact us for help, please do not send sensitive trip details, travel documents, or private information unless necessary.
 
