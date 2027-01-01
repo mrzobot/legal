@@ -8,7 +8,7 @@ Trip Assistant helps you prepare for trips, organize packing lists, record fligh
 
 The app uses information you choose to enter to help you plan and manage your trip. This may include:
 
-- Your chosen nickname, trip destinations, travel dates, and trip type.
+- Your chosen nickname, optional trip names, trip destinations, travel dates, and trip type.
 - Traveler nicknames and information about who is traveling with you.
 - Saved flight numbers, airports, dates, and times.
 - Packing items, quantities, groups, preparation progress, reminders, preferences, and any notes you choose to save.
@@ -25,7 +25,7 @@ If you grant iOS notification permission, the app can schedule local reminders f
 
 ## Sharing a trip
 
-When you choose to share a trip, the app lets you select and preview the information first. The current sharing feature can include the destination, travel dates, and saved flight itinerary. Private packing lists, personal notes, other trips, traveler rosters, booking confirmation numbers, and private documents are excluded from that itinerary-sharing preview.
+When you choose to share a trip, the app lets you select and preview the information first. The current sharing feature can include the destination, travel dates, and saved flight itinerary. Custom trip names, private packing lists, personal notes, other trips, traveler rosters, booking confirmation numbers, and private documents are excluded from that itinerary-sharing preview.
 
 Trip Assistant does not send your itinerary automatically. If you choose to share it through iOS, you control the destination. The app or service you select may process or retain the information under its own privacy policy. Copies you share are outside our control.
 
@@ -35,7 +35,7 @@ The normal trip experience is local-first. The app asks iOS to exclude its encry
 
 The development iOS app includes optional iCloud recovery. If you enable it, an encrypted recovery copy is stored in private storage associated with your own iCloud account. The app asks you to save a separate recovery key and enter it to enable or restore a backup. The key is not uploaded with the recovery copy. Backup is off by default and must be enabled for each new app session. Recovery requires both the copy and its key.
 
-This is a limited recovery copy, not a complete copy of everything in the app. It includes core trip details, saved flight numbers and departure information, and some packing preferences and quantities. It does not include private traveler rosters, notes, custom packing groups or items, scheduled reminders, flight connections, saved arrival dates and times, or separately remembered preferences. Replacing existing trips with a recovery copy can remove local information that was not in that copy. The exact recovery behavior will be reviewed before public release.
+This is a limited recovery copy, not a complete copy of everything in the app. It includes core trip details, saved flight numbers and departure information, and some packing preferences and quantities. It does not include custom trip names, private traveler rosters, notes, custom packing groups or items, scheduled reminders, flight connections, saved arrival dates and times, or separately remembered preferences. Replacing existing trips with a recovery copy can remove local information that was not in that copy. The exact recovery behavior will be reviewed before public release.
 
 Turning off backup stops new backups; it does not automatically remove the stored copy. Use the separate **Delete iCloud backup** action to remove it. Your iCloud account and backups are subject to Apple's privacy policy and account settings. The live iCloud recovery feature is still being evaluated.
 
